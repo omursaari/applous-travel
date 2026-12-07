@@ -49,6 +49,30 @@
 <priority>0.7</priority>
 </url>
 <url>
+<loc>https://www.applous.com/en/stays/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://www.applous.com/en/stays/" />
+<xhtml:link rel="alternate" hreflang="tr" href="https://www.applous.com/tr/konaklama/" />
+<xhtml:link rel="alternate" hreflang="ar" href="https://www.applous.com/ar/stays/" />
+<changefreq>monthly</changefreq>
+<priority>0.7</priority>
+</url>
+<url>
+<loc>https://www.applous.com/tr/konaklama/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://www.applous.com/en/stays/" />
+<xhtml:link rel="alternate" hreflang="tr" href="https://www.applous.com/tr/konaklama/" />
+<xhtml:link rel="alternate" hreflang="ar" href="https://www.applous.com/ar/stays/" />
+<changefreq>monthly</changefreq>
+<priority>0.7</priority>
+</url>
+<url>
+<loc>https://www.applous.com/ar/stays/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://www.applous.com/en/stays/" />
+<xhtml:link rel="alternate" hreflang="tr" href="https://www.applous.com/tr/konaklama/" />
+<xhtml:link rel="alternate" hreflang="ar" href="https://www.applous.com/ar/stays/" />
+<changefreq>monthly</changefreq>
+<priority>0.7</priority>
+</url>
+<url>
 <loc>https://www.applous.com/en/pricing/</loc>
 <xhtml:link rel="alternate" hreflang="en" href="https://www.applous.com/en/pricing/" />
 <xhtml:link rel="alternate" hreflang="tr" href="https://www.applous.com/tr/fiyatlar/" />
