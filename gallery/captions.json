@@ -22,5 +22,14 @@
   "bungalow/bedroom-jacuzzi-window.jpg": {"en":"Double bed, jacuzzi and the glass front of the A-frame","tr":"Çift kişilik yatak, jakuzi ve A-frame'in cam cephesi","ar":"سرير مزدوج وجاكوزي والواجهة الزجاجية للبنغلو"},
   "bungalow/jacuzzi-detail.jpg": {"en":"Indoor jacuzzi for two under warm wall lights","tr":"Sıcak aplik ışığında çift kişilik iç mekân jakuzi","ar":"جاكوزي داخلي لشخصين تحت إضاءة جدارية دافئة"},
   "bungalow/jacuzzi-lounge.jpg": {"en":"Jacuzzi with a view to the pool through the glass doors","tr":"Cam kapılardan havuza bakan jakuzi","ar":"جاكوزي يطل على المسبح عبر الأبواب الزجاجية"},
-  "bungalow/interior-kitchen-fireplace.jpg": {"en":"Open-plan room with kitchen corner, fireplace and sofa","tr":"Mutfak köşesi, şömine ve koltuklu açık salon","ar":"غرفة مفتوحة مع ركن مطبخ ومدفأة وأريكة"}
+  "bungalow/interior-kitchen-fireplace.jpg": {"en":"Open-plan room with kitchen corner, fireplace and sofa","tr":"Mutfak köşesi, şömine ve koltuklu açık salon","ar":"غرفة مفتوحة مع ركن مطبخ ومدفأة وأريكة"},
+  "glamping/dome-lounge-view.jpg": {"en":"From the bed: armchairs, the pool and Lake Sapanca through the dome window","tr":"Yataktan: koltuklar, havuz ve dome penceresinden Sapanca Gölü","ar":"من السرير: الكراسي والمسبح وبحيرة سبانجا عبر نافذة القبة"},
+  "glamping/dome-red-bedroom.jpg": {"en":"Dome with a double bed and a corner jacuzzi","tr":"Çift kişilik yatak ve köşe jakuzili dome","ar":"قبة مع سرير مزدوج وجاكوزي في الزاوية"},
+  "glamping/dome-bathroom.jpg": {"en":"Bathroom with shower, washbasin and WC","tr":"Duşlu, lavabolu ve WC'li banyo","ar":"حمام مع دش ومغسلة ودورة مياه"},
+  "glamping/dome-jacuzzi-bedroom.jpg": {"en":"Jacuzzi with petals, bed, kitchenette and TV inside the dome","tr":"Dome içinde gül yapraklı jakuzi, yatak, mini mutfak ve TV","ar":"جاكوزي بالبتلات وسرير ومطبخ صغير وتلفاز داخل القبة"},
+  "glamping/dome-bedroom-window.jpg": {"en":"Bed and jacuzzi facing the panoramic dome window","tr":"Panoramik dome penceresine bakan yatak ve jakuzi","ar":"سرير وجاكوزي أمام نافذة القبة البانورامية"},
+  "glamping/dome-red-jacuzzi.jpg": {"en":"Red jacuzzi for two, with the terrace beyond","tr":"Çift kişilik kırmızı jakuzi, arkada teras","ar":"جاكوزي أحمر لشخصين والشرفة خلفه"},
+  "glamping/pool-lake-day.jpg": {"en":"Round heated pool on the deck above Lake Sapanca","tr":"Sapanca Gölü'ne bakan güvertede yuvarlak ısıtmalı havuz","ar":"مسبح دائري مُدفأ على سطح خشبي يطل على بحيرة سبانجا"},
+  "glamping/pool-lake-sunset.jpg": {"en":"The pool lit up at sunset, with the lake below","tr":"Gün batımında ışıklı havuz ve aşağıda göl","ar":"المسبح مضاءً عند الغروب والبحيرة في الأسفل"},
+  "glamping/lake-evening-view.jpg": {"en":"Evening over Sapanca from the glamping site","tr":"Glamping alanından Sapanca'da akşam","ar":"المساء فوق سبانجا من موقع التخييم"}
 }
