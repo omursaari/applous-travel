@@ -1,4 +1,4 @@
-:HL["/applous-travel/_next/static/chunks/3nyvukmy8rbin.css","style"]
+:HL["/applous-travel/_next/static/chunks/3abribd23xkrt.css","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"/_not-found","h":64,"c":"$Q2"}]]
-0:{"b":"SjjFlFOL08FW4PUAn1bkp","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
+0:{"b":"Dl1lDak185WMbiF2NEMNK","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
