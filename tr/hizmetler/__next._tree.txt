@@ -1,4 +1,4 @@
-:HL["/applous-travel/_next/static/chunks/2ks9b56gws4_g.css","style"]
+:HL["/applous-travel/_next/static/chunks/2o4d6lr4n4or1.css","style"]
 :HL["/applous-travel/_next/static/media/113ff28cf9b2d953-s.p.421v1u00lnp2a.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/applous-travel/_next/static/media/180a42cfd56a8f5d-s.p.0s5mkn35-hrc5.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/applous-travel/_next/static/media/276a8f4fe816cb6b-s.p.2v2sz4qlut9s1.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
@@ -9,4 +9,4 @@
 3:[["children",{"s":"__PAGE__","h":160}]]
 2:[["children",{"s":"hizmetler","h":64,"c":"$Q3"}]]
 1:[["children",{"s":{"n":"locale","t":"d","k":"tr","s":[]},"h":131120,"c":"$Q2"}]]
-0:{"b":"xtwES84zNZfq-4PeguLnB","t":{"t":{"s":"","h":262224,"c":"$Q1"}}}
+0:{"b":"Ew3V1izp6P6sCc6mOWmSY","t":{"t":{"s":"","h":262224,"c":"$Q1"}}}
