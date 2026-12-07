@@ -16,5 +16,11 @@
   "interior/cognac-sliding-door.jpg": {"en":"Cognac interior through the open sliding door","tr":"Açık sürgülü kapıdan konyak rengi iç mekân","ar":"الداخل بلون الكونياك عبر الباب المنزلق المفتوح"},
   "interior/cognac-rear-bench.jpg": {"en":"Cognac rear bench and centre console","tr":"Konyak rengi arka koltuk ve orta konsol","ar":"مقعد خلفي بلون الكونياك وكونسول أوسط"},
   "welcome/flowers-bouquet.jpg": {"en":"Bouquet waiting on the seat for a guest","tr":"Misafiri koltukta bekleyen çiçek buketi","ar":"باقة ورد بانتظار الضيف على المقعد"},
-  "welcome/rose-petals-cabin.jpg": {"en":"Rose petals across the cabin floor for a special arrival","tr":"Özel bir karşılama için kabine serpilmiş gül yaprakları","ar":"بتلات ورد على أرضية المقصورة لاستقبال خاص"}
+  "welcome/rose-petals-cabin.jpg": {"en":"Rose petals across the cabin floor for a special arrival","tr":"Özel bir karşılama için kabine serpilmiş gül yaprakları","ar":"بتلات ورد على أرضية المقصورة لاستقبال خاص"},
+  "bungalow/aframe-pool-exterior.jpg": {"en":"A-frame bungalow with its private pool in Sapanca","tr":"Sapanca'da özel havuzlu A-frame bungalov","ar":"بنغلو على شكل A مع مسبح خاص في سبانجا"},
+  "bungalow/pool-lake-view.jpg": {"en":"Private pool and garden overlooking Lake Sapanca","tr":"Sapanca Gölü'ne bakan özel havuz ve bahçe","ar":"مسبح خاص وحديقة تطل على بحيرة سبانجا"},
+  "bungalow/bedroom-jacuzzi-window.jpg": {"en":"Double bed, jacuzzi and the glass front of the A-frame","tr":"Çift kişilik yatak, jakuzi ve A-frame'in cam cephesi","ar":"سرير مزدوج وجاكوزي والواجهة الزجاجية للبنغلو"},
+  "bungalow/jacuzzi-detail.jpg": {"en":"Indoor jacuzzi for two under warm wall lights","tr":"Sıcak aplik ışığında çift kişilik iç mekân jakuzi","ar":"جاكوزي داخلي لشخصين تحت إضاءة جدارية دافئة"},
+  "bungalow/jacuzzi-lounge.jpg": {"en":"Jacuzzi with a view to the pool through the glass doors","tr":"Cam kapılardan havuza bakan jakuzi","ar":"جاكوزي يطل على المسبح عبر الأبواب الزجاجية"},
+  "bungalow/interior-kitchen-fireplace.jpg": {"en":"Open-plan room with kitchen corner, fireplace and sofa","tr":"Mutfak köşesi, şömine ve koltuklu açık salon","ar":"غرفة مفتوحة مع ركن مطبخ ومدفأة وأريكة"}
 }
