@@ -1,0 +1,5 @@
+User-Agent: *
+Allow: /
+
+Host: https://www.applous.com
+Sitemap: https://www.applous.com/sitemap.xml

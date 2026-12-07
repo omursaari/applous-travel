@@ -1,0 +1,37 @@
+3:"$Sreact.fragment"
+4:"/applous-travel/_next/static/chunks/0b4ffcx41ks-k.js"
+5:"/applous-travel/_next/static/chunks/1klhyagft-jm3.js"
+6:"/applous-travel/_next/static/chunks/28j1vfk61tkdh.js"
+7:"/applous-travel/_next/static/chunks/02qz_jf1wpt7x.js"
+8:"/applous-travel/_next/static/chunks/3au6uk0o7g9dr.js"
+9:"/applous-travel/_next/static/chunks/1jt7-v_kxxnyh.js"
+a:"/applous-travel/_next/static/chunks/0cjip_bxhxk4p.js"
+b:"/applous-travel/_next/static/chunks/2twxwp7qc3d25.js"
+c:I[66326,["$4","$5","$6","$7","$8","$9","$a","$b"],"Hero"]
+d:I[68056,["$4","$5","$6","$7","$8","$9","$a","$b"],"QuickBook"]
+e:I[99428,["$4","$5","$6","$7","$8","$9","$a","$b"],"RouteTicker"]
+f:I[9950,["$4","$5","$6","$7","$8","$9","$a","$b"],"WhyApplous"]
+10:I[83118,["$4","$5","$6","$7","$8","$9","$a","$b"],"RealDrive"]
+11:I[28260,["$4","$5","$6","$7","$8","$9","$a","$b"],"Vehicle"]
+12:I[34909,["$4","$5","$6","$7","$8","$9","$a","$b"],"PricePreview"]
+13:I[91134,["$4","$5","$6","$7","$8","$9","$a","$b"],"BungalowBand"]
+14:I[1059,["$4","$5","$6","$7","$8","$9","$a","$b"],"Reviews"]
+15:I[52187,["$4","$5","$6","$7","$8","$9","$a","$b"],"FinalCta"]
+16:"/applous-travel/_next/static/chunks/3kd0gwfm-w7nu.js"
+17:I[97367,["$16"],"OutletBoundary"]
+18:"$Sreact.suspense"
+1c:"ViewportBoundary"
+1d:I[97367,["$16"],"$1c"]
+1e:"MetadataBoundary"
+1f:I[97367,["$16"],"$1e"]
+20:I[27201,["$16"],"IconMark"]
+1b:X
+2:[["children",{"s":"__PAGE__","h":128,"d":{"r":["$","$3","c",{"children":[[["$","div",null,{"aria-hidden":true,"className":"intro pointer-events-none fixed inset-0 z-[95] flex flex-col items-center justify-center bg-night text-ivory","children":[["$","svg",null,{"viewBox":"0 0 40 48","className":"intro-mark h-16 w-auto","aria-hidden":true,"children":[null,["$","path",null,{"d":"M5 47V23C5 13.5 12 7 20 2.5C28 7 35 13.5 35 23V47","fill":"none","stroke":"currentColor","strokeWidth":"1.6","strokeLinecap":"round","strokeLinejoin":"round"}],["$","path",null,{"d":"M5 33H35","stroke":"currentColor","strokeWidth":"1.6","strokeLinecap":"round"}],["$","path",null,{"d":"M14 33A6 6 0 0 1 26 33Z","fill":"var(--color-brass)"}],["$","path",null,{"d":"M15.5 38H24.5M18 42.5H22","stroke":"var(--color-brass)","strokeWidth":"1.2","strokeLinecap":"round"}]]}],["$","p",null,{"className":"intro-word mt-7 font-serif text-xl uppercase","children":"Applous"}],["$","span",null,{"className":"intro-line mt-6 block h-px w-40 bg-brass"}],["$","p",null,{"className":"intro-sub mt-5 text-[0.7rem] uppercase tracking-[0.3em] text-ivory-mute","children":"İstanbul · 41°00′ N 28°58′ E"}]]}],["$","$Lc",null,{}],["$","$Ld",null,{}],["$","$Le",null,{}],["$","$Lf",null,{}],["$","$L10",null,{}],["$","$L11",null,{}],["$","$L12",null,{}],["$","$L13",null,{}],["$","$L14",null,{}],["$","$L15",null,{}]],[["$","script","script-0",{"src":"/applous-travel/_next/static/chunks/1jt7-v_kxxnyh.js","async":true}],["$","script","script-1",{"src":"/applous-travel/_next/static/chunks/0cjip_bxhxk4p.js","async":true}],["$","script","script-2",{"src":"/applous-travel/_next/static/chunks/2twxwp7qc3d25.js","async":true}]],["$","$L17",null,{"children":["$","$18",null,{"name":"Next.MetadataOutlet","children":"$@19"}]}]]}],"p":"$@1a","v":null,"s":"$1b"}}]]
+1:[["children",{"s":{"n":"locale","t":"d","k":"en","s":[]},"h":131120,"c":"$Q2"}]]
+0:{"t":{"t":{"s":"","h":262224,"c":"$Q1"},"h":{"r":["$","$3","h",{"children":[null,["$","$L1d",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#0B1220"}],["$","meta","3",{"name":"color-scheme","content":"dark"}]]}],["$","$L1f",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$18",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Istanbul Airport Transfer · VIP Mercedes Vito | Applous"}],["$","meta","1",{"name":"description","content":"Private VIP Mercedes Vito transfers from Istanbul Airport (IST) and Sabiha Gökçen (SAW) to the city. Fixed price per vehicle, flight tracking, meet and greet with your name, 24/7."}],["$","meta","2",{"name":"application-name","content":"Applous"}],["$","link","3",{"rel":"canonical","href":"https://www.applous.com/en/"}],["$","link","4",{"rel":"alternate","hrefLang":"en","href":"https://www.applous.com/en/"}],["$","link","5",{"rel":"alternate","hrefLang":"tr","href":"https://www.applous.com/tr/"}],["$","link","6",{"rel":"alternate","hrefLang":"x-default","href":"https://www.applous.com/en/"}],["$","meta","7",{"name":"format-detection","content":"telephone=no"}],["$","meta","8",{"property":"og:title","content":"Istanbul Airport Transfer · VIP Mercedes Vito | Applous"}],["$","meta","9",{"property":"og:description","content":"Private VIP Mercedes Vito transfers from Istanbul Airport (IST) and Sabiha Gökçen (SAW) to the city. Fixed price per vehicle, flight tracking, meet and greet with your name, 24/7."}],["$","meta","10",{"property":"og:url","content":"https://www.applous.com/en/"}],["$","meta","11",{"property":"og:site_name","content":"Applous"}],["$","meta","12",{"property":"og:locale","content":"en_GB"}],["$","meta","13",{"property":"og:image","content":"https://www.applous.com/og/home-en.jpg"}],["$","meta","14",{"property":"og:image:width","content":"1200"}],["$","meta","15",{"property":"og:image:height","content":"630"}],["$","meta","16",{"property":"og:image:alt","content":"Istanbul Airport Transfer · VIP Mercedes Vito | Applous"}],["$","meta","17",{"property":"og:locale:alternate","content":"tr_TR"}],["$","meta","18",{"property":"og:type","content":"website"}],["$","meta","19",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","20",{"name":"twitter:title","content":"Istanbul Airport Transfer · VIP Mercedes Vito | Applous"}],["$","meta","21",{"name":"twitter:description","content":"Private VIP Mercedes Vito transfers from Istanbul Airport (IST) and Sabiha Gökçen (SAW) to the city. Fixed price per vehicle, flight tracking, meet and greet with your name, 24/7."}],["$","meta","22",{"name":"twitter:image","content":"https://www.applous.com/og/home-en.jpg"}],["$","link","23",{"rel":"icon","href":"/applous-travel/favicon.svg"}],["$","$L20","24",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@21","v":null,"s":"$1b"}},"u":"$@22","b":"SjjFlFOL08FW4PUAn1bkp"}
+19:null
+22:true
+1b:300
+1b:C
+21:"$undefined"
+1a:"$undefined"

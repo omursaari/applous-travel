@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+<url>
+<loc>https://www.applous.com/en/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://www.applous.com/en/" />
+<xhtml:link rel="alternate" hreflang="tr" href="https://www.applous.com/tr/" />
+<changefreq>monthly</changefreq>
+<priority>1</priority>
+</url>
+<url>
+<loc>https://www.applous.com/tr/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://www.applous.com/en/" />
+<xhtml:link rel="alternate" hreflang="tr" href="https://www.applous.com/tr/" />
+<changefreq>monthly</changefreq>
+<priority>1</priority>
+</url>
+<url>
+<loc>https://www.applous.com/en/services/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://www.applous.com/en/services/" />
+<xhtml:link rel="alternate" hreflang="tr" href="https://www.applous.com/tr/hizmetler/" />
+<changefreq>monthly</changefreq>
+<priority>0.7</priority>
+</url>
+<url>
+<loc>https://www.applous.com/tr/hizmetler/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://www.applous.com/en/services/" />
+<xhtml:link rel="alternate" hreflang="tr" href="https://www.applous.com/tr/hizmetler/" />
+<changefreq>monthly</changefreq>
+<priority>0.7</priority>
+</url>
+<url>
+<loc>https://www.applous.com/en/pricing/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://www.applous.com/en/pricing/" />
+<xhtml:link rel="alternate" hreflang="tr" href="https://www.applous.com/tr/fiyatlar/" />
+<changefreq>monthly</changefreq>
+<priority>0.9</priority>
+</url>
+<url>
+<loc>https://www.applous.com/tr/fiyatlar/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://www.applous.com/en/pricing/" />
+<xhtml:link rel="alternate" hreflang="tr" href="https://www.applous.com/tr/fiyatlar/" />
+<changefreq>monthly</changefreq>
+<priority>0.9</priority>
+</url>
+<url>
+<loc>https://www.applous.com/en/gallery/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://www.applous.com/en/gallery/" />
+<xhtml:link rel="alternate" hreflang="tr" href="https://www.applous.com/tr/galeri/" />
+<changefreq>monthly</changefreq>
+<priority>0.7</priority>
+</url>
+<url>
+<loc>https://www.applous.com/tr/galeri/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://www.applous.com/en/gallery/" />
+<xhtml:link rel="alternate" hreflang="tr" href="https://www.applous.com/tr/galeri/" />
+<changefreq>monthly</changefreq>
+<priority>0.7</priority>
+</url>
+<url>
+<loc>https://www.applous.com/en/about/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://www.applous.com/en/about/" />
+<xhtml:link rel="alternate" hreflang="tr" href="https://www.applous.com/tr/hakkimizda/" />
+<changefreq>monthly</changefreq>
+<priority>0.7</priority>
+</url>
+<url>
+<loc>https://www.applous.com/tr/hakkimizda/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://www.applous.com/en/about/" />
+<xhtml:link rel="alternate" hreflang="tr" href="https://www.applous.com/tr/hakkimizda/" />
+<changefreq>monthly</changefreq>
+<priority>0.7</priority>
+</url>
+<url>
+<loc>https://www.applous.com/en/contact/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://www.applous.com/en/contact/" />
+<xhtml:link rel="alternate" hreflang="tr" href="https://www.applous.com/tr/iletisim/" />
+<changefreq>monthly</changefreq>
+<priority>0.7</priority>
+</url>
+<url>
+<loc>https://www.applous.com/tr/iletisim/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://www.applous.com/en/contact/" />
+<xhtml:link rel="alternate" hreflang="tr" href="https://www.applous.com/tr/iletisim/" />
+<changefreq>monthly</changefreq>
+<priority>0.7</priority>
+</url>
+<url>
+<loc>https://www.applous.com/en/booking/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://www.applous.com/en/booking/" />
+<xhtml:link rel="alternate" hreflang="tr" href="https://www.applous.com/tr/rezervasyon/" />
+<changefreq>monthly</changefreq>
+<priority>0.9</priority>
+</url>
+<url>
+<loc>https://www.applous.com/tr/rezervasyon/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://www.applous.com/en/booking/" />
+<xhtml:link rel="alternate" hreflang="tr" href="https://www.applous.com/tr/rezervasyon/" />
+<changefreq>monthly</changefreq>
+<priority>0.9</priority>
+</url>
+</urlset>
