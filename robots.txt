@@ -1,5 +1,5 @@
 User-Agent: *
 Allow: /
 
-Host: https://www.velensaturizm.com
-Sitemap: https://www.velensaturizm.com/sitemap.xml
+Host: https://www.velensatravel.com
+Sitemap: https://www.velensatravel.com/sitemap.xml
