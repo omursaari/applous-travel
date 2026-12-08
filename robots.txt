@@ -1,5 +1,5 @@
 User-Agent: *
 Allow: /
 
-Host: https://www.applous.com
-Sitemap: https://www.applous.com/sitemap.xml
+Host: https://www.velensaturizm.com
+Sitemap: https://www.velensaturizm.com/sitemap.xml
