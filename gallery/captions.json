@@ -1,35 +1,172 @@
 {
-  "vehicles/vito-exterior-day.jpg": {"en":"Black Mercedes-Benz Vito parked above the city","tr":"Şehre bakan bir yolda park halindeki siyah Mercedes-Benz Vito","ar":"سيارة مرسيدس بنز فيتو سوداء متوقفة على طريق يطل على المدينة"},
-  "interior/starlight-cream-lounge.jpg": {"en":"Cream leather lounge under a starlight ceiling","tr":"Yıldızlı tavan altında krem deri oturma alanı","ar":"صالون جلدي كريمي تحت سقف بنجوم مضيئة"},
-  "interior/starlight-tv-lounge.jpg": {"en":"Rear lounge with screen, speakers and starlight roof","tr":"Ekran, hoparlörler ve yıldızlı tavanlı arka salon","ar":"صالون خلفي مع شاشة ومكبرات صوت وسقف نجوم مضيء"},
-  "interior/captain-seats-cream.jpg": {"en":"Cream captain seats with walnut console","tr":"Ceviz konsollu krem kaptan koltuklar","ar":"مقاعد كابتن كريمية مع كونسول من خشب الجوز"},
-  "interior/white-lounge-rear.jpg": {"en":"White leather cabin with ambient light, facing the rear bench","tr":"Ambiyans ışıklı beyaz deri kabin, arka koltuk yönü","ar":"مقصورة جلدية بيضاء بإضاءة هادئة باتجاه المقعد الخلفي"},
-  "interior/white-lounge-side.jpg": {"en":"Rear bench seen from the sliding door","tr":"Sürgülü kapıdan arka koltuk görünümü","ar":"المقعد الخلفي كما يُرى من الباب المنزلق"},
-  "interior/blue-ambient-rear.jpg": {"en":"Cabin in blue ambient lighting","tr":"Mavi ambiyans ışığında kabin","ar":"المقصورة بإضاءة زرقاء هادئة"},
-  "interior/blue-ambient-seats.jpg": {"en":"Quilted rear seats in blue light","tr":"Mavi ışıkta kapitone arka koltuklar","ar":"مقاعد خلفية مبطنة تحت ضوء أزرق"},
-  "interior/door-panel-ambient.jpg": {"en":"Door panel with light strip","tr":"Işık şeritli kapı paneli","ar":"لوحة باب مع شريط إضاءة"},
-  "interior/armrest-console.jpg": {"en":"Centre armrest with cup holders","tr":"Bardaklıklı orta kolçak","ar":"مسند ذراع أوسط مع حوامل أكواب"},
-  "interior/white-rear-bench.jpg": {"en":"Two-seat rear bench with console","tr":"Konsollu iki kişilik arka koltuk","ar":"مقعد خلفي لشخصين مع كونسول"},
-  "interior/fold-out-table.jpg": {"en":"Fold-out table between the seats","tr":"Koltuklar arasında açılır masa","ar":"طاولة قابلة للطي بين المقاعد"},
-  "interior/door-panel-detail.jpg": {"en":"Door panel detail with speaker and cup holder","tr":"Hoparlör ve bardaklıklı kapı paneli detayı","ar":"تفاصيل لوحة الباب مع مكبر صوت وحامل أكواب"},
-  "interior/cognac-lounge.jpg": {"en":"Cognac leather lounge with cushions","tr":"Yastıklı konyak rengi deri salon","ar":"صالون جلدي بلون الكونياك مع وسائد"},
-  "interior/cognac-sliding-door.jpg": {"en":"Cognac interior through the open sliding door","tr":"Açık sürgülü kapıdan konyak rengi iç mekân","ar":"الداخل بلون الكونياك عبر الباب المنزلق المفتوح"},
-  "interior/cognac-rear-bench.jpg": {"en":"Cognac rear bench and centre console","tr":"Konyak rengi arka koltuk ve orta konsol","ar":"مقعد خلفي بلون الكونياك وكونسول أوسط"},
-  "welcome/flowers-bouquet.jpg": {"en":"Bouquet waiting on the seat for a guest","tr":"Misafiri koltukta bekleyen çiçek buketi","ar":"باقة ورد بانتظار الضيف على المقعد"},
-  "welcome/rose-petals-cabin.jpg": {"en":"Rose petals across the cabin floor for a special arrival","tr":"Özel bir karşılama için kabine serpilmiş gül yaprakları","ar":"بتلات ورد على أرضية المقصورة لاستقبال خاص"},
-  "bungalow/aframe-pool-exterior.jpg": {"en":"A-frame bungalow with its private pool in Sapanca","tr":"Sapanca'da özel havuzlu A-frame bungalov","ar":"بنغلو على شكل A مع مسبح خاص في سبانجا"},
-  "bungalow/pool-lake-view.jpg": {"en":"Private pool and garden overlooking Lake Sapanca","tr":"Sapanca Gölü'ne bakan özel havuz ve bahçe","ar":"مسبح خاص وحديقة تطل على بحيرة سبانجا"},
-  "bungalow/bedroom-jacuzzi-window.jpg": {"en":"Double bed, jacuzzi and the glass front of the A-frame","tr":"Çift kişilik yatak, jakuzi ve A-frame'in cam cephesi","ar":"سرير مزدوج وجاكوزي والواجهة الزجاجية للبنغلو"},
-  "bungalow/jacuzzi-detail.jpg": {"en":"Indoor jacuzzi for two under warm wall lights","tr":"Sıcak aplik ışığında çift kişilik iç mekân jakuzi","ar":"جاكوزي داخلي لشخصين تحت إضاءة جدارية دافئة"},
-  "bungalow/jacuzzi-lounge.jpg": {"en":"Jacuzzi with a view to the pool through the glass doors","tr":"Cam kapılardan havuza bakan jakuzi","ar":"جاكوزي يطل على المسبح عبر الأبواب الزجاجية"},
-  "bungalow/interior-kitchen-fireplace.jpg": {"en":"Open-plan room with kitchen corner, fireplace and sofa","tr":"Mutfak köşesi, şömine ve koltuklu açık salon","ar":"غرفة مفتوحة مع ركن مطبخ ومدفأة وأريكة"},
-  "glamping/dome-lounge-view.jpg": {"en":"From the bed: armchairs, the pool and Lake Sapanca through the dome window","tr":"Yataktan: koltuklar, havuz ve dome penceresinden Sapanca Gölü","ar":"من السرير: الكراسي والمسبح وبحيرة سبانجا عبر نافذة القبة"},
-  "glamping/dome-red-bedroom.jpg": {"en":"Dome with a double bed and a corner jacuzzi","tr":"Çift kişilik yatak ve köşe jakuzili dome","ar":"قبة مع سرير مزدوج وجاكوزي في الزاوية"},
-  "glamping/dome-bathroom.jpg": {"en":"Bathroom with shower, washbasin and WC","tr":"Duşlu, lavabolu ve WC'li banyo","ar":"حمام مع دش ومغسلة ودورة مياه"},
-  "glamping/dome-jacuzzi-bedroom.jpg": {"en":"Jacuzzi with petals, bed, kitchenette and TV inside the dome","tr":"Dome içinde gül yapraklı jakuzi, yatak, mini mutfak ve TV","ar":"جاكوزي بالبتلات وسرير ومطبخ صغير وتلفاز داخل القبة"},
-  "glamping/dome-bedroom-window.jpg": {"en":"Bed and jacuzzi facing the panoramic dome window","tr":"Panoramik dome penceresine bakan yatak ve jakuzi","ar":"سرير وجاكوزي أمام نافذة القبة البانورامية"},
-  "glamping/dome-red-jacuzzi.jpg": {"en":"Red jacuzzi for two, with the terrace beyond","tr":"Çift kişilik kırmızı jakuzi, arkada teras","ar":"جاكوزي أحمر لشخصين والشرفة خلفه"},
-  "glamping/pool-lake-day.jpg": {"en":"Round heated pool on the deck above Lake Sapanca","tr":"Sapanca Gölü'ne bakan güvertede yuvarlak ısıtmalı havuz","ar":"مسبح دائري مُدفأ على سطح خشبي يطل على بحيرة سبانجا"},
-  "glamping/pool-lake-sunset.jpg": {"en":"The pool lit up at sunset, with the lake below","tr":"Gün batımında ışıklı havuz ve aşağıda göl","ar":"المسبح مضاءً عند الغروب والبحيرة في الأسفل"},
-  "glamping/lake-evening-view.jpg": {"en":"Evening over Sapanca from the glamping site","tr":"Glamping alanından Sapanca'da akşam","ar":"المساء فوق سبانجا من موقع التخييم"}
+  "vehicles/vito-exterior-day.jpg": {
+    "en": "Black Mercedes-Benz Vito parked above the city",
+    "tr": "Şehre bakan bir yolda park halindeki siyah Mercedes-Benz Vito",
+    "ar": "سيارة مرسيدس بنز فيتو سوداء متوقفة على طريق يطل على المدينة"
+  },
+  "interior/starlight-cream-lounge.jpg": {
+    "en": "Cream leather lounge under a starlight ceiling",
+    "tr": "Yıldızlı tavan altında krem deri oturma alanı",
+    "ar": "صالون جلدي كريمي تحت سقف بنجوم مضيئة"
+  },
+  "interior/starlight-tv-lounge.jpg": {
+    "en": "Rear lounge with screen, speakers and starlight roof",
+    "tr": "Ekran, hoparlörler ve yıldızlı tavanlı arka salon",
+    "ar": "صالون خلفي مع شاشة ومكبرات صوت وسقف نجوم مضيء"
+  },
+  "interior/captain-seats-cream.jpg": {
+    "en": "Cream captain seats with walnut console",
+    "tr": "Ceviz konsollu krem kaptan koltuklar",
+    "ar": "مقاعد كابتن كريمية مع كونسول من خشب الجوز"
+  },
+  "interior/white-lounge-rear.jpg": {
+    "en": "White leather cabin with ambient light, facing the rear bench",
+    "tr": "Ambiyans ışıklı beyaz deri kabin, arka koltuk yönü",
+    "ar": "مقصورة جلدية بيضاء بإضاءة هادئة باتجاه المقعد الخلفي"
+  },
+  "interior/white-lounge-side.jpg": {
+    "en": "Rear bench seen from the sliding door",
+    "tr": "Sürgülü kapıdan arka koltuk görünümü",
+    "ar": "المقعد الخلفي كما يُرى من الباب المنزلق"
+  },
+  "interior/blue-ambient-rear.jpg": {
+    "en": "Cabin in blue ambient lighting",
+    "tr": "Mavi ambiyans ışığında kabin",
+    "ar": "المقصورة بإضاءة زرقاء هادئة"
+  },
+  "interior/blue-ambient-seats.jpg": {
+    "en": "Quilted rear seats in blue light",
+    "tr": "Mavi ışıkta kapitone arka koltuklar",
+    "ar": "مقاعد خلفية مبطنة تحت ضوء أزرق"
+  },
+  "interior/door-panel-ambient.jpg": {
+    "en": "Door panel with light strip",
+    "tr": "Işık şeritli kapı paneli",
+    "ar": "لوحة باب مع شريط إضاءة"
+  },
+  "interior/armrest-console.jpg": {
+    "en": "Centre armrest with cup holders",
+    "tr": "Bardaklıklı orta kolçak",
+    "ar": "مسند ذراع أوسط مع حوامل أكواب"
+  },
+  "interior/white-rear-bench.jpg": {
+    "en": "Two-seat rear bench with console",
+    "tr": "Konsollu iki kişilik arka koltuk",
+    "ar": "مقعد خلفي لشخصين مع كونسول"
+  },
+  "interior/fold-out-table.jpg": {
+    "en": "Fold-out table between the seats",
+    "tr": "Koltuklar arasında açılır masa",
+    "ar": "طاولة قابلة للطي بين المقاعد"
+  },
+  "interior/door-panel-detail.jpg": {
+    "en": "Door panel detail with speaker and cup holder",
+    "tr": "Hoparlör ve bardaklıklı kapı paneli detayı",
+    "ar": "تفاصيل لوحة الباب مع مكبر صوت وحامل أكواب"
+  },
+  "interior/cognac-lounge.jpg": {
+    "en": "Cognac leather lounge with cushions",
+    "tr": "Yastıklı konyak rengi deri salon",
+    "ar": "صالون جلدي بلون الكونياك مع وسائد"
+  },
+  "interior/cognac-sliding-door.jpg": {
+    "en": "Cognac interior through the open sliding door",
+    "tr": "Açık sürgülü kapıdan konyak rengi iç mekân",
+    "ar": "الداخل بلون الكونياك عبر الباب المنزلق المفتوح"
+  },
+  "interior/cognac-rear-bench.jpg": {
+    "en": "Cognac rear bench and centre console",
+    "tr": "Konyak rengi arka koltuk ve orta konsol",
+    "ar": "مقعد خلفي بلون الكونياك وكونسول أوسط"
+  },
+  "welcome/flowers-bouquet.jpg": {
+    "en": "Bouquet waiting on the seat for a guest",
+    "tr": "Misafiri koltukta bekleyen çiçek buketi",
+    "ar": "باقة ورد بانتظار الضيف على المقعد"
+  },
+  "welcome/rose-petals-cabin.jpg": {
+    "en": "Rose petals across the cabin floor for a special arrival",
+    "tr": "Özel bir karşılama için kabine serpilmiş gül yaprakları",
+    "ar": "بتلات ورد على أرضية المقصورة لاستقبال خاص"
+  },
+  "bungalow/aframe-pool-exterior.jpg": {
+    "en": "A-frame bungalow with its private pool in Sapanca",
+    "tr": "Sapanca'da özel havuzlu A-frame bungalov",
+    "ar": "بنغلو على شكل A مع مسبح خاص في سبانجا"
+  },
+  "bungalow/pool-lake-view.jpg": {
+    "en": "Private pool and garden overlooking Lake Sapanca",
+    "tr": "Sapanca Gölü'ne bakan özel havuz ve bahçe",
+    "ar": "مسبح خاص وحديقة تطل على بحيرة سبانجا"
+  },
+  "bungalow/bedroom-jacuzzi-window.jpg": {
+    "en": "Double bed, jacuzzi and the glass front of the A-frame",
+    "tr": "Çift kişilik yatak, jakuzi ve A-frame'in cam cephesi",
+    "ar": "سرير مزدوج وجاكوزي والواجهة الزجاجية للبنغلو"
+  },
+  "bungalow/jacuzzi-detail.jpg": {
+    "en": "Indoor jacuzzi for two under warm wall lights",
+    "tr": "Sıcak aplik ışığında çift kişilik iç mekân jakuzi",
+    "ar": "جاكوزي داخلي لشخصين تحت إضاءة جدارية دافئة"
+  },
+  "bungalow/jacuzzi-lounge.jpg": {
+    "en": "Jacuzzi with a view to the pool through the glass doors",
+    "tr": "Cam kapılardan havuza bakan jakuzi",
+    "ar": "جاكوزي يطل على المسبح عبر الأبواب الزجاجية"
+  },
+  "bungalow/interior-kitchen-fireplace.jpg": {
+    "en": "Open-plan room with kitchen corner, fireplace and sofa",
+    "tr": "Mutfak köşesi, şömine ve koltuklu açık salon",
+    "ar": "غرفة مفتوحة مع ركن مطبخ ومدفأة وأريكة"
+  },
+  "glamping/dome-lounge-view.jpg": {
+    "en": "From the bed: armchairs, the pool and Lake Sapanca through the dome window",
+    "tr": "Yataktan: koltuklar, havuz ve dome penceresinden Sapanca Gölü",
+    "ar": "من السرير: الكراسي والمسبح وبحيرة سبانجا عبر نافذة القبة"
+  },
+  "glamping/dome-red-bedroom.jpg": {
+    "en": "Dome with a double bed and a corner jacuzzi",
+    "tr": "Çift kişilik yatak ve köşe jakuzili dome",
+    "ar": "قبة مع سرير مزدوج وجاكوزي في الزاوية"
+  },
+  "glamping/dome-bathroom.jpg": {
+    "en": "Bathroom with shower, washbasin and WC",
+    "tr": "Duşlu, lavabolu ve WC'li banyo",
+    "ar": "حمام مع دش ومغسلة ودورة مياه"
+  },
+  "glamping/dome-jacuzzi-bedroom.jpg": {
+    "en": "Jacuzzi with petals, bed, kitchenette and TV inside the dome",
+    "tr": "Dome içinde gül yapraklı jakuzi, yatak, mini mutfak ve TV",
+    "ar": "جاكوزي بالبتلات وسرير ومطبخ صغير وتلفاز داخل القبة"
+  },
+  "glamping/dome-bedroom-window.jpg": {
+    "en": "Bed and jacuzzi facing the panoramic dome window",
+    "tr": "Panoramik dome penceresine bakan yatak ve jakuzi",
+    "ar": "سرير وجاكوزي أمام نافذة القبة البانورامية"
+  },
+  "glamping/dome-red-jacuzzi.jpg": {
+    "en": "Red jacuzzi for two, with the terrace beyond",
+    "tr": "Çift kişilik kırmızı jakuzi, arkada teras",
+    "ar": "جاكوزي أحمر لشخصين والشرفة خلفه"
+  },
+  "glamping/pool-lake-day.jpg": {
+    "en": "Round heated pool on the deck above Lake Sapanca",
+    "tr": "Sapanca Gölü'ne bakan güvertede yuvarlak ısıtmalı havuz",
+    "ar": "مسبح دائري مُدفأ على سطح خشبي يطل على بحيرة سبانجا"
+  },
+  "glamping/pool-lake-sunset.jpg": {
+    "en": "The pool lit up at sunset, with the lake below",
+    "tr": "Gün batımında ışıklı havuz ve aşağıda göl",
+    "ar": "المسبح مضاءً عند الغروب والبحيرة في الأسفل"
+  },
+  "glamping/lake-evening-view.jpg": {
+    "en": "Evening over Sapanca from the glamping site",
+    "tr": "Glamping alanından Sapanca'da akşam",
+    "ar": "المساء فوق سبانجا من موقع التخييم"
+  },
+  "vehicles/vito-airport-arrivals.jpg": {
+    "en": "Black Mercedes-Benz Vito with Velensa Travel livery at the Istanbul Airport arrivals entrance, a chauffeur in a suit holding a Velensa Travel sign for arriving guests",
+    "tr": "İstanbul Havalimanı geliş katı girişinde Velensa Travel logolu siyah Mercedes-Benz Vito; takım elbiseli şoför, gelen misafirler için Velensa Travel tabelası tutuyor",
+    "ar": "سيارة مرسيدس بنز فيتو سوداء بشعار ڤيلينسا ترافل عند مدخل صالة الوصول في مطار إسطنبول، وسائق ببدلة يحمل لافتة ڤيلينسا ترافل لاستقبال الضيوف"
+  }
 }
